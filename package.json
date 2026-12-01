@@ -1,6 +1,15 @@
 {
   "name": "hetbestegoed",
   "type": "module",
+  "scripts": {
+    "format": "oxfmt .",
+    "generate:maps": "node scripts/generate-maps.js",
+    "clean": "rm -rf public/",
+    "start:zola": "zola serve",
+    "start:css": "tailwindcss -i ./base.css -o ./static/css/styles.css --watch",
+    "css:prod": "tailwindcss -i ./base.css -o ./static/css/styles.css --minify",
+    "build:prod": "aube run clean && aube run css:prod && zola build && BUILD_DIR=public node scripts/build.js && cp CNAME public/"
+  },
   "dependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
