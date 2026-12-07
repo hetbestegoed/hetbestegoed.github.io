@@ -16,7 +16,7 @@
     "csso": "^5.0.5",
     "html-minifier-terser": "^7.2.0",
     "oxfmt": "^0.81.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
   }
 }
